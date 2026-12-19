@@ -14,12 +14,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.1",
-    "astro": "^7.3.8",
-    "astro-llms-md": "^3.0.3"
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.2",
+    "astro-llms-md": "^3.0.4"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   }
 }
